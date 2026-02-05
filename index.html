@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday Miss Thomas 🎉</title>
+<style>
+body {
+  margin: 0;
+  font-family: 'Comic Sans MS', cursive;
+  background: linear-gradient(#ffe6f0, #fff);
+  text-align: center;
+}
+
+#envelope {
+  margin-top: 120px;
+  font-size: 120px;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+#envelope:hover {
+  transform: scale(1.1);
+}
+
+#birthday {
+  display: none;
+  padding: 20px;
+}
+
+h1 {
+  color: #ff4d88;
+}
+
+.decor {
+  font-size: 50px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  max-width: 500px;
+  margin: auto;
+}
+
+.card {
+  background: #fff;
+  padding: 15px;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  cursor: pointer;
+}
+
+.card:hover {
+  background: #ffe6f0;
+}
+</style>
+</head>
+
+<body>
+
+<div id="envelope" onclick="openCard()">💌</div>
+<p>Click the envelope</p>
+
+<div id="birthday">
+  <h1>Happy Birthday Miss Thomas 🎉</h1>
+  <div class="decor">🎂 🎈 🎈 🎂</div>
+
+  <div class="cards">
+    <div class="card">Thank you for being an amazing teacher 💖</div>
+    <div class="card">We appreciate all that you do 🌸</div>
+    <div class="card">You make learning fun ✨</div>
+    <div class="card">Wishing you happiness and joy 🎊</div>
+    <div class="card">You inspire us every day 🌟</div>
+    <div class="card">Best wishes always 💐</div>
+    <div class="card">Hope your day is as special as you are 💕</div>
+    <div class="card">Happy Birthday! 🎉🎂</div>
+  </div>
+</div>
+
+<script>
+function openCard() {
+  document.getElementById("envelope").style.display = "none";
+  document.querySelector("p").style.display = "none";
+  document.getElementById("birthday").style.display = "block";
+}
+</script>
+
+</body>
+</html>
